@@ -66,9 +66,8 @@ def criar_interface():
 
     # Estado
     ttk.Label(frame, text="Estado:").grid(row=4, column=0, sticky="w")
-    label_estado_value = ttk.Label(frame, text="", width=40, relief="solid", anchor="w")
-    label_estado_value.grid(row=4, column=1, columnspan=2, padx=5, pady=5)
-
+    label_estado_value = ttk.Label(frame, text="", width=5, relief="solid", anchor="w")
+    label_estado_value.grid(row=4, column=1, padx=5, pady=5, sticky="w")
 
     return root,style,frame,entry_cep,btn_buscar,label_endereco_value,label_bairro_value,label_cidade_value,label_estado_value
     
